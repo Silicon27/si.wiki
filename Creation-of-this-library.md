@@ -1,0 +1,1 @@
+Here is where I would log and blog my progress, as well as the behind-the-scenes details of each intricate aspect of the development process.
